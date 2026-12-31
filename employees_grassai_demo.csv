@@ -1,0 +1,11 @@
+personCode,name,type,groupId,email,phone,employeeId,designation,consentGiven
+EMP-GAI-001,Demo Employee 01,EMPLOYEE,6ae5c4199d31367d614d0f58,employee01@grassai-demo.test,,GAI-001,Demo Associate,false
+EMP-GAI-002,Demo Employee 02,EMPLOYEE,6ae5c4199d31367d614d0f58,employee02@grassai-demo.test,,GAI-002,Demo Associate,false
+EMP-GAI-003,Demo Employee 03,EMPLOYEE,6ae5c4199d31367d614d0f58,employee03@grassai-demo.test,,GAI-003,Demo Associate,false
+EMP-GAI-004,Demo Employee 04,EMPLOYEE,6ae5c4199d31367d614d0f58,employee04@grassai-demo.test,,GAI-004,Demo Associate,false
+EMP-GAI-005,Demo Employee 05,EMPLOYEE,6ae5c4199d31367d614d0f58,employee05@grassai-demo.test,,GAI-005,Demo Associate,false
+EMP-GAI-006,Demo Employee 06,EMPLOYEE,6ae5c4199d31367d614d0f58,employee06@grassai-demo.test,,GAI-006,Demo Associate,false
+EMP-GAI-007,Demo Employee 07,EMPLOYEE,6ae5c4199d31367d614d0f58,employee07@grassai-demo.test,,GAI-007,Demo Associate,false
+EMP-GAI-008,Demo Employee 08,EMPLOYEE,6ae5c4199d31367d614d0f58,employee08@grassai-demo.test,,GAI-008,Demo Associate,false
+EMP-GAI-009,Demo Employee 09,EMPLOYEE,6ae5c4199d31367d614d0f58,employee09@grassai-demo.test,,GAI-009,Demo Associate,false
+EMP-GAI-010,Demo Employee 10,EMPLOYEE,6ae5c4199d31367d614d0f58,employee10@grassai-demo.test,,GAI-010,Demo Associate,false
